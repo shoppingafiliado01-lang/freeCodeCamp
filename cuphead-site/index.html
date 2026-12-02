@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cuphead — Inkwell Isles</title>
+    <meta
+      name="description"
+      content="Uma página no estilo cartoon dos anos 30: Cuphead, Mugman e os chefes das Inkwell Isles."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="vignette" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#top">
+        <span class="brand__dot" aria-hidden="true"></span>
+        Inkwell Isles
+      </a>
+      <nav class="topbar__nav" aria-label="Seções">
+        <a href="#personagens">Personagens</a>
+        <a href="#chefes">Chefes</a>
+        <a href="#sobre">Sobre</a>
+      </nav>
+      <a class="btn btn--ghost" href="#chefes">Ver chefes</a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero__copy">
+          <p class="eyebrow">Run 'n' gun · 1930</p>
+          <h1 class="title">
+            <span class="title__word">CUP</span><span class="title__word title__word--alt">HEAD</span>
+          </h1>
+          <p class="lede">
+            Duas xícaras, uma dívida com o Diabo e umas ilhas inteiras de chefes
+            mal-humorados. Corra, atire e não quebre a louça.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn--primary" href="#chefes">Jogar agora</a>
+            <a class="btn btn--ghost" href="#personagens">Conhecer o elenco</a>
+          </div>
+          <dl class="stats">
+            <div><dt>Chefes</dt><dd>3</dd></div>
+            <div><dt>Fases</dt><dd>12</dd></div>
+            <div><dt>Dificuldade</dt><dd>Brutal</dd></div>
+          </dl>
+        </div>
+
+        <figure class="hero__art">
+          <div class="stamp" aria-hidden="true">Inkwell<br />Isles</div>
+          <svg class="cup" viewBox="0 0 320 360" role="img" aria-label="Cuphead, uma xícara com canudo e luvas brancas">
+            <g stroke="#14100e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+              <path class="cup__straw" d="M176 92 L214 34 L246 52" fill="none" />
+              <path d="M96 96 h128 a18 18 0 0 1 18 18 v108 a74 74 0 0 1 -148 0 V114 a18 18 0 0 1 18 -18 z" fill="#f7efdd" />
+              <path d="M96 96 h128" fill="none" />
+              <ellipse cx="137" cy="168" rx="19" ry="26" fill="#fdf8ee" />
+              <ellipse cx="183" cy="168" rx="19" ry="26" fill="#fdf8ee" />
+              <circle cx="140" cy="174" r="9" fill="#14100e" stroke="none" />
+              <circle cx="180" cy="174" r="9" fill="#14100e" stroke="none" />
+              <path d="M150 214 q10 12 20 0" fill="none" />
+              <path d="M118 236 q42 30 84 0" fill="#b3202a" />
+              <path d="M64 250 q-26 12 -6 40 q14 20 40 6" fill="#fdf8ee" />
+              <path d="M256 250 q26 12 6 40 q-14 20 -40 6" fill="#fdf8ee" />
+              <path d="M112 300 h96 l-10 26 h-76 z" fill="#b3202a" />
+              <path d="M126 326 v18 M160 326 v22 M194 326 v18" fill="none" />
+            </g>
+          </svg>
+        </figure>
+      </section>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Don't deal with the Devil</span><span>★</span>
+          <span>Não negocie com o Diabo</span><span>★</span>
+          <span>Don't deal with the Devil</span><span>★</span>
+          <span>Não negocie com o Diabo</span><span>★</span>
+        </div>
+      </div>
+
+      <section id="personagens" class="section">
+        <header class="section__head">
+          <h2>O elenco</h2>
+          <p>Três moradores das ilhas que definitivamente não te meteram nessa encrenca.</p>
+        </header>
+        <ul class="cards">
+          <li class="card">
+            <svg class="card__art" viewBox="0 0 120 120" role="img" aria-label="Cuphead">
+              <g stroke="#14100e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+                <path d="M62 34 L78 14 L92 22" fill="none" />
+                <path d="M34 36 h52 a10 10 0 0 1 10 10 v40 a36 36 0 0 1 -72 0 V46 a10 10 0 0 1 10 -10 z" fill="#f7efdd" />
+                <ellipse cx="51" cy="66" rx="8" ry="11" fill="#fff" />
+                <ellipse cx="69" cy="66" rx="8" ry="11" fill="#fff" />
+                <circle cx="52" cy="68" r="4" fill="#14100e" stroke="none" />
+                <circle cx="68" cy="68" r="4" fill="#14100e" stroke="none" />
+                <path d="M56 84 q4 6 8 0" fill="none" />
+              </g>
+            </svg>
+            <h3>Cuphead</h3>
+            <p>O irmão impulsivo. Acha que um dedo a mais no gatilho resolve qualquer coisa.</p>
+            <span class="tag">Jogável</span>
+          </li>
+          <li class="card">
+            <svg class="card__art" viewBox="0 0 120 120" role="img" aria-label="Mugman">
+              <g stroke="#14100e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+                <path d="M30 40 h50 a10 10 0 0 1 10 10 v34 a34 34 0 0 1 -70 0 V50 a10 10 0 0 1 10 -10 z" fill="#f7efdd" />
+                <path d="M90 56 q18 4 16 20 q-2 16 -18 14" fill="#f7efdd" />
+                <ellipse cx="46" cy="66" rx="8" ry="11" fill="#fff" />
+                <ellipse cx="64" cy="66" rx="8" ry="11" fill="#fff" />
+                <circle cx="47" cy="68" r="4" fill="#14100e" stroke="none" />
+                <circle cx="63" cy="68" r="4" fill="#14100e" stroke="none" />
+                <path d="M50 84 q5 6 10 0" fill="none" />
+              </g>
+            </svg>
+            <h3>Mugman</h3>
+            <p>O irmão sensato. Sugere recuar, respirar e ler o contrato antes de assinar.</p>
+            <span class="tag">Jogável</span>
+          </li>
+          <li class="card">
+            <svg class="card__art" viewBox="0 0 120 120" role="img" aria-label="Elder Kettle">
+              <g stroke="#14100e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+                <path d="M36 58 q0 -26 24 -26 q24 0 24 26 v26 a22 22 0 0 1 -48 0 z" fill="#d8a13a" />
+                <path d="M84 62 q16 2 16 14 q0 12 -14 12" fill="#d8a13a" />
+                <path d="M36 70 q-20 6 -14 22 q4 10 16 8" fill="#d8a13a" />
+                <ellipse cx="52" cy="66" rx="5" ry="6" fill="#fff" />
+                <ellipse cx="66" cy="66" rx="5" ry="6" fill="#fff" />
+                <path d="M52 82 q7 6 14 0" fill="none" />
+              </g>
+            </svg>
+            <h3>Elder Kettle</h3>
+            <p>A chaleira que criou os dois. Também quem contou a lenda do Diabo. Obrigado, vovô.</p>
+            <span class="tag">NPC</span>
+          </li>
+        </ul>
+      </section>
+
+      <section id="chefes" class="section section--dark">
+        <header class="section__head">
+          <h2>Os chefes</h2>
+          <p>Cada um com três fases, dois padrões de ataque e zero paciência.</p>
+        </header>
+        <ul class="bosses">
+          <li class="boss">
+            <span class="boss__num">01</span>
+            <div>
+              <h3>The Devil</h3>
+              <p>Chefe final. Cobra dívidas em almas e não aceita fiado.</p>
+            </div>
+            <span class="boss__level" aria-label="Dificuldade 5 de 5">★★★★★</span>
+          </li>
+          <li class="boss">
+            <span class="boss__num">02</span>
+            <div>
+              <h3>Cagney Carnation</h3>
+              <p>Uma flor com sementes teleguiadas e um sorriso grande demais.</p>
+            </div>
+            <span class="boss__level" aria-label="Dificuldade 4 de 5">★★★★☆</span>
+          </li>
+          <li class="boss">
+            <span class="boss__num">03</span>
+            <div>
+              <h3>Ribby &amp; Croaks</h3>
+              <p>Dois sapos em turnos. Um soca, o outro cospe fogo. Justo.</p>
+            </div>
+            <span class="boss__level" aria-label="Dificuldade 3 de 5">★★★☆☆</span>
+          </li>
+        </ul>
+      </section>
+
+      <section id="sobre" class="final">
+        <h2>Pronto pra assinar?</h2>
+        <p>Não assine nada. Só pegue o controle.</p>
+        <a class="btn btn--primary btn--big" href="#top">Começar de novo</a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Página de fã, feita no estilo cartoon dos anos 30. Cuphead © StudioMDHR.</p>
+      <p class="footer__small">Tinta, papel e nenhum compromisso com o Diabo.</p>
+    </footer>
+  </body>
+</html>
